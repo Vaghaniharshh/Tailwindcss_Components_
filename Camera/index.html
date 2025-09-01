@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camera</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex items-center justify-center min-h-screen relative bg-gray-50">
+
+  <div class="absolute inset-0 flex items-center justify-center">
+    <img src="/assets/camera.png" alt="background phone" class="w-96 opacity-70 blur-2xl">
+  </div>
+
+  <div class="relative z-10 bg-white/70 backdrop-blur-md rounded-2xl shadow-lg p-6 max-w-5xl w-full flex flex-col md:flex-row items-center gap-10">
+    
+    <div class="flex justify-center md:w-1/2">
+      <img src="/assets/phone.jpg" alt="Phone" class="w-60 md:w-72 rounded-lg shadow-md">
+    </div>
+
+    <div class="md:w-1/2 space-y-6 text-center md:text-left">
+      
+      <div class="flex justify-center md:justify-start">
+        <div class="bg-gray-200 p-4 rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" 
+               class="w-6 h-6 text-gray-700" 
+               fill="none" 
+               viewBox="0 0 24 24" 
+               stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                  d="M3 7h2l2-3h10l2 3h2a2 2 0 012 2v9a2 2 0 
+                     01-2 2H3a2 2 0 01-2-2V9a2 2 0 
+                     012-2zm9 3a4 4 0 100 8 4 4 0 000-8z" />
+          </svg>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-semibold">The sky was cloudless and of a deep dark blue.</h2>
+        <p class="text-gray-600 mt-2">
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+          Aliquid voluptates fuga, animi iste natus laboriosam hic blanditiis.
+        </p>
+        <a href="#" class="text-blue-600 font-medium mt-3 inline-block">Learn more</a>
+      </div>
+
+      <hr class="border-gray-300">
+
+      <div class="flex items-center justify-center md:justify-start gap-4">
+        <div class="bg-green-400 text-white w-12 h-12 flex items-center justify-center rounded-full font-bold">
+          LB
+        </div>
+        <div class="text-left">
+          <h4 class="font-semibold">Luca Blight</h4>
+          <p class="text-gray-500 text-sm">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
